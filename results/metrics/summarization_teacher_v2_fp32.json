@@ -1,0 +1,10 @@
+{
+  "task": "summarization",
+  "model": "results/checkpoints/teacher_xsum_bart_large_v2/best",
+  "rouge1": 0.40254646598581956,
+  "rouge2": 0.17843599712910974,
+  "rougeL": 0.3238860176979931,
+  "ece": 0.2946456022540742,
+  "mce": 0.8375322193927438,
+  "ccd": 0.05987626710098628
+}

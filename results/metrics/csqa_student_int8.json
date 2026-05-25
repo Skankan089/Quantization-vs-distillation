@@ -1,0 +1,8 @@
+{
+  "task": "commonsense",
+  "model": "results/checkpoints/student_csqa_bert_base_int8",
+  "accuracy": 0.5315315315315315,
+  "ece": 0.20805712095496112,
+  "mce": 0.44488457441329954,
+  "ccd": 4.944489170141746
+}

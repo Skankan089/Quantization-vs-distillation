@@ -1,0 +1,9 @@
+{
+  "task": "qa",
+  "model": "results/checkpoints/teacher_qa_roberta_large/checkpoint-68163",
+  "exact_match": 0.6376,
+  "f1": 0.7828068412104321,
+  "ece": 0.26423241131007674,
+  "mce": 0.45311775085699824,
+  "ccd": 26423241.131007675
+}

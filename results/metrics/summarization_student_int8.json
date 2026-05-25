@@ -1,0 +1,10 @@
+{
+  "task": "summarization",
+  "model": "results/checkpoints/student_xsum_bart_base/int8",
+  "rouge1": 0.2643614953590994,
+  "rouge2": 0.07531794911459852,
+  "rougeL": 0.1998721992870407,
+  "ece": 0.3103191114133315,
+  "mce": 0.5965176301965577,
+  "ccd": 0.05335747255034469
+}

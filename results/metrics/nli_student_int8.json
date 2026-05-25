@@ -1,0 +1,8 @@
+{
+  "task": "nli",
+  "model": "results/checkpoints/student_nli_bert_base_int8",
+  "accuracy": 0.6226,
+  "ece": 0.04922441689968112,
+  "mce": 0.08533380459144846,
+  "ccd": 0.4064119114194605
+}

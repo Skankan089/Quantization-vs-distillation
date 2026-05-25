@@ -1,0 +1,8 @@
+{
+  "task": "commonsense",
+  "model": "results/checkpoints/teacher_csqa_roberta_large/best",
+  "accuracy": 0.19737919737919737,
+  "ece": 0.002620814070654731,
+  "mce": 0.002620814070654731,
+  "ccd": -0.9251195979812934
+}

@@ -1,0 +1,9 @@
+{
+  "task": "qa",
+  "model": "results/checkpoints/student_qa_bert_base_int8",
+  "exact_match": 0.5296,
+  "f1": 0.6849733372147506,
+  "ece": 0.10551859922260046,
+  "mce": 0.8750946074724197,
+  "ccd": -0.6006598936919424
+}

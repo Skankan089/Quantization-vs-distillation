@@ -1,0 +1,8 @@
+{
+  "task": "ner",
+  "model": "results/checkpoints/student_ner_bert_base_fixed_int8",
+  "f1": 0.8964993673555461,
+  "ece": 0.10191200168364599,
+  "mce": 0.4696646161072436,
+  "ccd": 1.9117714766755993
+}

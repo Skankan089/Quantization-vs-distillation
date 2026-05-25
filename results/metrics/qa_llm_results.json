@@ -1,0 +1,216 @@
+{
+  "task": "qa",
+  "dataset": "SQuAD 2.0",
+  "results": [
+    {
+      "model": "Gemma-2-27B",
+      "quant": "NF4",
+      "n": 500,
+      "exact_match": 0.530,
+      "f1": 0.580,
+      "ece": 0.110,
+      "mce": 0.272,
+      "ccd": 0.0
+    },
+    {
+      "model": "Gemma-2-27B",
+      "quant": "Q6_K",
+      "n": 500,
+      "exact_match": 0.586,
+      "f1": 0.628,
+      "ece": 0.141,
+      "mce": 0.548,
+      "ccd": 0.2859
+    },
+    {
+      "model": "Gemma-2-27B",
+      "quant": "Q4_K_M",
+      "n": 500,
+      "exact_match": 0.568,
+      "f1": 0.613,
+      "ece": 0.145,
+      "mce": 0.380,
+      "ccd": 0.3216
+    },
+    {
+      "model": "Gemma-2-27B",
+      "quant": "Q3_K_M",
+      "n": 500,
+      "exact_match": 0.560,
+      "f1": 0.613,
+      "ece": 0.099,
+      "mce": 0.179,
+      "ccd": -0.0948
+    },
+    {
+      "model": "Gemma-4-31B",
+      "quant": "NF4",
+      "n": 500,
+      "exact_match": 0.776,
+      "f1": 0.833,
+      "ece": 0.752,
+      "mce": 0.820,
+      "ccd": 0.0
+    },
+    {
+      "model": "Llama-3.1-8B",
+      "quant": "NF4",
+      "n": 500,
+      "exact_match": 0.426,
+      "f1": 0.475,
+      "ece": 0.078,
+      "mce": 0.122,
+      "ccd": 0.0
+    },
+    {
+      "model": "Llama-3.1-8B",
+      "quant": "INT8",
+      "n": 500,
+      "exact_match": 0.342,
+      "f1": 0.389,
+      "ece": 0.076,
+      "mce": 0.479,
+      "ccd": -0.0273
+    },
+    {
+      "model": "Llama-3.1-8B",
+      "quant": "Q6_K",
+      "n": 500,
+      "exact_match": 0.336,
+      "f1": 0.386,
+      "ece": 0.055,
+      "mce": 0.187,
+      "ccd": -0.2925
+    },
+    {
+      "model": "Llama-3.1-8B",
+      "quant": "Q4_K_M",
+      "n": 500,
+      "exact_match": 0.326,
+      "f1": 0.374,
+      "ece": 0.066,
+      "mce": 0.469,
+      "ccd": -0.1561
+    },
+    {
+      "model": "Llama-3.1-8B",
+      "quant": "Q3_K_M",
+      "n": 500,
+      "exact_match": 0.356,
+      "f1": 0.402,
+      "ece": 0.059,
+      "mce": 0.878,
+      "ccd": -0.2432
+    },
+    {
+      "model": "Llama-3.1-8B",
+      "quant": "Distilled",
+      "n": 2000,
+      "exact_match": 0.676,
+      "f1": 0.747,
+      "ece": 0.500,
+      "mce": 0.623,
+      "ccd": 0.0
+    },
+    {
+      "model": "Llama-3.3-70B",
+      "quant": "NF4",
+      "n": 500,
+      "exact_match": 0.610,
+      "f1": 0.691,
+      "ece": 0.577,
+      "mce": 0.695,
+      "ccd": 0.0
+    },
+    {
+      "model": "Llama-3.3-70B",
+      "quant": "Q4_K_M",
+      "n": 500,
+      "exact_match": 0.462,
+      "f1": 0.534,
+      "ece": 0.134,
+      "mce": 0.438,
+      "ccd": -0.7676
+    },
+    {
+      "model": "Llama-3.3-70B",
+      "quant": "Q3_K_M",
+      "n": 500,
+      "exact_match": 0.436,
+      "f1": 0.501,
+      "ece": 0.144,
+      "mce": 0.350,
+      "ccd": -0.7497
+    },
+    {
+      "model": "QwQ-32B",
+      "quant": "NF4",
+      "n": 500,
+      "exact_match": 0.626,
+      "f1": 0.681,
+      "ece": 0.363,
+      "mce": 0.776,
+      "ccd": 0.0
+    },
+    {
+      "model": "QwQ-32B",
+      "quant": "Q6_K",
+      "n": 500,
+      "exact_match": 0.386,
+      "f1": 0.432,
+      "ece": 0.054,
+      "mce": 0.309,
+      "ccd": -0.8519
+    },
+    {
+      "model": "QwQ-32B",
+      "quant": "Q4_K_M",
+      "n": 500,
+      "exact_match": 0.402,
+      "f1": 0.449,
+      "ece": 0.064,
+      "mce": 0.284,
+      "ccd": -0.8250
+    },
+    {
+      "model": "Qwen-2.5-14B",
+      "quant": "NF4",
+      "n": 500,
+      "exact_match": 0.468,
+      "f1": 0.517,
+      "ece": 0.084,
+      "mce": 0.361,
+      "ccd": 0.0
+    },
+    {
+      "model": "Qwen-2.5-14B",
+      "quant": "Q6_K",
+      "n": 500,
+      "exact_match": 0.462,
+      "f1": 0.510,
+      "ece": 0.112,
+      "mce": 0.403,
+      "ccd": 0.3308
+    },
+    {
+      "model": "Qwen-2.5-14B",
+      "quant": "Q4_K_M",
+      "n": 500,
+      "exact_match": 0.464,
+      "f1": 0.513,
+      "ece": 0.089,
+      "mce": 0.395,
+      "ccd": 0.0551
+    },
+    {
+      "model": "Qwen-2.5-14B",
+      "quant": "Q3_K_M",
+      "n": 500,
+      "exact_match": 0.452,
+      "f1": 0.500,
+      "ece": 0.088,
+      "mce": 0.481,
+      "ccd": 0.0429
+    }
+  ]
+}

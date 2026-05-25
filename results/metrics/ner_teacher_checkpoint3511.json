@@ -1,0 +1,8 @@
+{
+  "task": "ner",
+  "model": "results/checkpoints/teacher_ner_roberta_large/checkpoint-3511",
+  "f1": 0.9348767488341105,
+  "ece": 0.006032722179535709,
+  "mce": 0.2117733210325241,
+  "ccd": -0.8276365091561226
+}

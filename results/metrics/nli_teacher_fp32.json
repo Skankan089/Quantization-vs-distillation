@@ -1,0 +1,8 @@
+{
+  "task": "nli",
+  "model": "results/checkpoints/teacher_nli_roberta_large/checkpoint-102800",
+  "accuracy": 0.888,
+  "ece": 0.0956898309290409,
+  "mce": 0.41728862912155856,
+  "ccd": 9568983.09290409
+}

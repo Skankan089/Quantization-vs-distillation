@@ -1,0 +1,15 @@
+{
+  "task": "ner",
+  "model": "results/checkpoints/student_ner_bert_base_fixed_int8",
+  "temperature": 0.40890952606117476,
+  "calibration_fraction": 0.5,
+  "n_tokens_calibration": 7066,
+  "n_tokens_eval": 7067,
+  "f1": 0.9188727583262168,
+  "ece_before": 0.10297915283402588,
+  "mce_before": 0.4746019932075336,
+  "ece_after": 0.005899164820839062,
+  "mce_after": 0.24524319557388197,
+  "ccd_before": 1.9422615095435962,
+  "ccd_after": -0.8314524336903125
+}

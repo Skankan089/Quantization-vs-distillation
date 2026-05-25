@@ -1,0 +1,8 @@
+{
+  "task": "commonsense",
+  "model": "results/checkpoints/teacher_csqa_bert_large/best",
+  "accuracy": 0.6232596232596233,
+  "ece": 0.03180875566335705,
+  "mce": 0.10711722522974015,
+  "ccd": -0.09117840961837007
+}

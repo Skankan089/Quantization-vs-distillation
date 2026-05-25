@@ -1,0 +1,15 @@
+task: nli
+model_name: roberta-large
+teacher_model: roberta-large
+student_model: bert-base-uncased
+distil_student_model: distilbert-base-uncased
+max_length: 256
+learning_rate: 2.0e-5
+num_train_epochs: 3
+per_device_train_batch_size: 32
+per_device_eval_batch_size: 64
+weight_decay: 0.01
+distillation:
+  temperature: 4.0
+  alpha: 0.5
+seed: 42
